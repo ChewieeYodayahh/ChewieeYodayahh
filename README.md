@@ -5,9 +5,13 @@
 
 <p align="center"><a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#results">Results</a> &nbsp;·&nbsp; <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/carlos-david-jamandre-57ab2a278/">LinkedIn</a></p>
 
-I’m David, an IT student at **National University Manila** and project manager at **Team Syncra**. I build web, mobile and desktop apps, turning ideas into products that actually work.
+I’m David, an IT student at **National University Manila** and project manager at **Team Syncra**. I build web, mobile and desktop apps, and now a game, turning ideas into products that actually work.
 
 ## Projects
+
+<a href="https://harurot.vercel.app"><img src="assets/harurot.svg" width="100%" alt="HARUROT: Outrun the police on Philippine highways."></a>
+
+A browser racing game set on EDSA, NLEX, SCTEX and TPLEX. Play as the racer or the police, or drive a turbo jeepney. Built with Three.js and Supabase, and submitted to the AppBuildersPH Holiday Game Jam 2026. [Play the game](https://harurot.vercel.app)
 
 <a href="https://papaldo-ka.vercel.app"><img src="assets/papaldo.svg" width="100%" alt="Papaldo Ka: Practice investing without real money."></a>
 
